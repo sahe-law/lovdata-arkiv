@@ -1,0 +1,19 @@
+{
+ "hentet_utc": "2026-12-19T09:27:38+00:00",
+ "kilde": "https://api.lovdata.no/v1/publicData/get/",
+ "lisens": "Datakilde Lovdata, NLOD 2.0",
+ "filer": {
+  "gjeldende-lover.tar.bz2": {
+   "sha256": "6ac0e72438b88264f42a0fb04c6bd4be67a8b2806d4f16a031e23d7ee14064c3",
+   "bytes": 5867544,
+   "lovdata_sist_endret": "2026-12-19T02:31:00Z",
+   "lovdata_bytes": "5867544"
+  },
+  "gjeldende-sentrale-forskrifter.tar.bz2": {
+   "sha256": "5d554d7cb12cc8e5cf105c1410a7c1fb640a4c7910d6951de26a944fbfa7471a",
+   "bytes": 21827714,
+   "lovdata_sist_endret": "2026-12-19T02:31:00Z",
+   "lovdata_bytes": "21827714"
+  }
+ }
+}
